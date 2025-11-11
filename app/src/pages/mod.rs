@@ -1,0 +1,27 @@
+pub mod home;
+pub mod login;
+pub mod register;
+// pub mod dashboard;
+// pub mod runner_dashboard;
+// pub mod tasks;
+// pub mod task_create;
+// pub mod task_detail;
+// pub mod squads;
+// pub mod squad_detail;
+// pub mod profile;
+// pub mod verification;
+pub mod not_found;
+
+pub use home::Home;
+pub use login::Login;
+pub use register::Register;
+// pub use dashboard::Dashboard;
+// pub use runner_dashboard::RunnerDashboard;
+// pub use tasks::Tasks;
+// pub use task_create::TaskCreate;
+// pub use task_detail::TaskDetail;
+// pub use squads::Squads;
+// pub use squad_detail::SquadDetail;
+// pub use profile::Profile;
+// pub use verification::Verification;
+pub use not_found::NotFound;

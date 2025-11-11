@@ -1,0 +1,20 @@
+[package]
+name = "shared"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+validator = { workspace = true }
+thiserror = { workspace = true }
+
+# Make sqlx optional and only include when ssr feature is enabled
+sqlx = { workspace = true, optional = true }
+
+[features]
+default = []
+ssr = ["sqlx"]
+hydrate = []

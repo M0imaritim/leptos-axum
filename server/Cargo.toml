@@ -1,0 +1,53 @@
+[package]
+name = "server"
+version.workspace = true
+edition.workspace = true
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+shared = { path = "../shared", features = ["ssr"] }
+app = { path = "../app", default-features = false, features = ["ssr"] }
+leptos = { workspace = true, features = [ "ssr" ]}
+leptos_axum.workspace = true
+
+axum.workspace = true
+
+simple_logger.workspace = true
+tokio.workspace = true
+tower.workspace = true
+tower-http.workspace = true
+log.workspace = true
+
+sqlx = { workspace = true }
+
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+uuid = { workspace = true }
+chrono = { workspace = true }
+
+reqwest = { workspace = true }
+
+jsonwebtoken = { workspace = true }
+bcrypt = { workspace = true }
+
+dotenvy = { workspace = true }
+
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+
+validator = { workspace = true }
+geo = { workspace = true }
+redis = { workspace = true }
+web-push = { workspace = true }
+
+governor = { workspace = true }
+multer = { workspace = true }
+
+once_cell = { workspace = true }
+regex = { workspace = true }
+clap = { workspace = true, features = ["derive"] }
